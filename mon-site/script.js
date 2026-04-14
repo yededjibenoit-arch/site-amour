@@ -22,5 +22,10 @@ coeur.remove();
 },5000);
 
 }
+function message(){
 
+document.getElementById("amour").innerHTML =
+"Mon amour ❤️ merci d'entré dans ma vie. Chaque jour avec toi dois être un cadeau. je t'aime et je comprend maintenant";
+
+}
 setInterval(pluieCoeur,300);
