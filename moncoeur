@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Pour toi ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Accueil</a>
+<a href="poemes.html">Poèmes</a>
+<a href="priere.html">Prière</a>
+</nav>
+
+<div class="container">
+
+<h1>Bonjour mon cœur ❤️</h1>
+
+<p>C'est Ben ! Je suis un futur développeur web 💻</p>
+
+<p>
+Nous ne savons pas comment cela nous est arrivé, mais ce qui est sûr,
+nous avons tous les deux un faible l'un pour l'autre.
+Je m'amuse en faisant ce mini site pour te prouver un amour qui grandit.
+</p>
+
+<h2>Mes objectifs pour nous :</h2>
+
+<ul>
+<li>T'apprendre le piano 🎹</li>
+<li>Te soutenir en tout</li>
+<li>Faire de toi ma meilleure coéquipière</li>
+<li>Partager ma vie avec toi ❤️</li>
+</ul>
+
+</div>
+
+</body>
+</html>
