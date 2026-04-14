@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Laisse moi un message ❤️</title>
+
+<link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+
+<h1>Ecris moi un message mon amour ❤️</h1>
+
+<textarea id="texte" rows="6" cols="40" placeholder="Ecris ton message ici..."></textarea>
+
+<br><br>
+
+<button onclick="sauvegarder()">Envoyer le message 💌</button>
+
+<p id="confirmation"></p>
+
+<script>
+
+function sauvegarder(){
+
+let message = document.getElementById("texte").value;
+
+localStorage.setItem("messageAmour", message);
+
+document.getElementById("confirmation").innerHTML = "Message envoyé ❤️";
+
+}
+
+</script>
+
+</body>
+</html>
